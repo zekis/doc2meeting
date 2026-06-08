@@ -1,0 +1,8 @@
+profiles:
+  - name: Narrator
+    mode: builtin
+    builtin_speaker: "Damien Black"
+
+  - name: Reviewer
+    mode: builtin
+    builtin_speaker: "Brenda Stern"
